@@ -1,0 +1,35 @@
+/* BillSplit pi.dev token VALUES (S6P1 transcription from
+   .ref/pi.dev-snapshot-2026-09-23/pi.css — verified values).
+   S1 owns this path + var names; S5 imports it. */
+:root {
+  --color-parchment: #dacbc2;
+  --color-moonstone: #ebe7e4;
+  --color-driftwood: #5c5752;
+  --color-evening-blue: #252f3d;
+  --color-terracotta: #844f3b;
+  --color-terracotta-light: #b86b52;
+  --color-sunkissed: #e1b06e;
+  --color-sage: #a3a473;
+  --color-tidal-blue: #4b607c;
+  --color-accent-blue: #6a9fcc;
+  --accent: #6a9fcc;
+  --accent-rust: #8f3222;
+  --bg-deep: #0d1116;
+  --bg-canvas: #161d27;
+  --panel: #212730e6;
+  --panel-soft: #252f3dd1;
+  --line: #49505980;
+  --text: #ebe7e4;
+  --muted: #9fa4abad;
+  /* Site (light paper) derivations. */
+  --paper: #e4dfda;
+  --paper-grid: #d5cfc8;
+  --ink: #252f3d;
+  --ink-soft: #5c5752;
+  --sky: #4d9abf;
+  --rust: #844f3b;
+  --serif: "Plantin MT Pro", Plantin, Georgia, "Times New Roman", serif;
+  --mono: "Commit Mono", ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+  --accent-mono: "Departure Mono", "Commit Mono", ui-monospace, monospace;
+  --page-grid-cell: 20px;
+}
