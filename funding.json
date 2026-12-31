@@ -1,0 +1,60 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "Nitish Agarwal",
+    "email": "nitishagar@gmail.com",
+    "description": "I am an engineering leader based in India who contributes to open-source projects maintained by others. Since November 2025 I have had 17 pull requests merged into Taskcluster, the system behind Mozilla's continuous integration. I have also contributed to Apache Superset, balena, LiteLLM, Jenkins, minikube and Arduino CLI, and I spoke at PyData Global 2026 and PyCon AU.",
+    "webpageUrl": {
+      "url": "https://github.com/nitishagar"
+    }
+  },
+  "projects": [
+    {
+      "guid": "taskcluster-contributions",
+      "name": "Taskcluster (upstream contributions)",
+      "description": "Taskcluster is the task execution framework that supports Mozilla's continuous integration and release processes. It is maintained by Mozilla and its contributors. I am an outside contributor, and this entry covers only my own contribution work, not the project's funding. My merged pull requests: https://github.com/taskcluster/taskcluster/pulls?q=is%3Apr+author%3Anitishagar+is%3Amerged",
+      "webpageUrl": {
+        "url": "https://github.com/taskcluster/taskcluster"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/taskcluster/taskcluster"
+      },
+      "licenses": [
+        "spdx:MPL-2.0"
+      ],
+      "tags": [
+        "continuous-integration",
+        "developer-tools",
+        "devops",
+        "automation",
+        "testing"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "description": "Bank transfer in India. I will share payment details privately when FOSS United contacts me."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "taskcluster-fellowship-2027",
+        "status": "active",
+        "name": "Fellowship: Taskcluster upstream work (6 months)",
+        "description": "Six months, about 120 hours, on Taskcluster, the CI system behind Firefox. I am an outside contributor with 17 merged PRs. Months 1-2: worker upgrade crash (issue 9453), clean task shutdown (9272). Months 3-4: async Python downloads (8050), Docker payload docs (8622). Months 5-6: hooks search (7972), Windows proxy tests (9650), one session for an Indian FOSS group. Forum update each quarter. Full plan: https://nitishagar.github.io/taskcluster-fellowship",
+        "amount": 120000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank-transfer"
+        ]
+      }
+    ]
+  }
+}
